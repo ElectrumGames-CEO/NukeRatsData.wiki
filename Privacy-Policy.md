@@ -1,0 +1,1 @@
+At this moment - game don't gather anything data
